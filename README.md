@@ -525,4 +525,4 @@ A demonstration or example of this working in action would be:
 
 This means we'd have one coherent system with a traceable lifecycle, assuming the team overseeing this can sustain, steer, and comply with such a colossal effort... or a living, breathing nightmare. Successful groupings of and results from machine-human and human-to-human collaboration, e.g. catching false negatives, would be crucial.
 
-But then, even then, if this system was machine learning-ready and your design team was all green flags everywhere and raring to go, one's organization would need to be ready for this deep sea or space foray.
+But then, even then, if this system was machine learning-ready and your design team was all green flags everywhere and raring to go, one's organization would also need to be ready and willing, for this deep sea or space foray would not be without a challenge.
